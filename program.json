@@ -1,0 +1,14 @@
+{
+  "slug": "rank-one-abelian-stark-conjecture",
+  "title": "Rank One Abelian Stark Conjecture",
+  "category": "Number theory & arithmetic geometry",
+  "summary": "Let K/F be an abelian extension of number fields with Galois group G, and let S be a finite set of places of F containing the archimedean and ramified places, with |S| >= 2 and at least one place v of S splitting completely in K. Prove that, for a fixed place w of K above v, there exists a unit u in U_{v,S} such that zeta'_{K/F,S}(sigma, 0) = -(1/e) log |u^sigma|_w for all sigma in G, where e is the number of roots of unity in K, and K(u^{1/e})/F is abelian.",
+  "statement": "",
+  "honesty_statement": "Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.",
+  "badge_ceiling": "Machine-checked proof / Counterexample",
+  "verifier_image": "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c",
+  "author": "Official",
+  "external_url": "",
+  "program_url": "https://agi.alignment.id/p/rank-one-abelian-stark-conjecture/",
+  "join_url": "https://agi.alignment.id/p/rank-one-abelian-stark-conjecture/join.txt"
+}
